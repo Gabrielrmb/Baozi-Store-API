@@ -12,29 +12,29 @@ A API permite gerenciar as principais informações de uma loja, incluindo clien
 
 Funcionalidades
 
-Clientes: cadastro, consulta, atualização e exclusão de clientes.
+- Clientes: cadastro, consulta, atualização e exclusão de clientes.
 
-Produtos: cadastro, consulta, atualização e exclusão de produtos.
+- Produtos: cadastro, consulta, atualização e exclusão de produtos.
 
-Pedidos: criação, consulta, atualização e exclusão de pedidos.
+- Pedidos: criação, consulta, atualização e exclusão de pedidos.
 
-API REST: disponibilização de endpoints para comunicação e manipulação dos dados.
+- API REST: disponibilização de endpoints para comunicação e manipulação dos dados.
 
-Persistência de dados: armazenamento das informações em banco de dados MySQL.
+- Persistência de dados: armazenamento das informações em banco de dados MySQL.
 
 Tecnologias utilizadas
 
-Java
+- Java
 
-Spring Boot
+- Spring Boot
 
-Spring Data JPA
+- Spring Data JPA
 
-MySQL
+- MySQL
 
-Maven
+- Maven
 
-Postman
+- Postman
 
 Estrutura do projeto
 
